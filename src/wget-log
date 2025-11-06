@@ -1,0 +1,11 @@
+--2025-11-06 15:10:39--  https://release-assets.githubusercontent.com/github-production-release-asset/162905847/58728680-3cf7-11e9-94f6-5558e2e82ea9?sp=r
+Resolving release-assets.githubusercontent.com (release-assets.githubusercontent.com)... 185.199.111.133, 185.199.108.133, 185.199.109.133, ...
+Connecting to release-assets.githubusercontent.com (release-assets.githubusercontent.com)|185.199.111.133|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 40699275 (39M) [application/octet-stream]
+Saving to: ‘58728680-3cf7-11e9-94f6-5558e2e82ea9?sp=r’
+
+           58728680-3c   0%[                            ]       0  --.-KB/s                         58728680-3cf  15%[===>                        ]   6.18M  30.7MB/s                        58728680-3cf7  34%[========>                   ]  13.25M  33.0MB/s                       58728680-3cf7-  52%[=============>              ]  20.19M  33.6MB/s                      58728680-3cf7-1  71%[==================>         ]  27.65M  34.5MB/s                     58728680-3cf7-11  90%[========================>   ]  34.99M  34.9MB/s               58728680-3cf7-11e9-94f 100%[===========================>]  38.81M  34.8MB/s    in 1.1s    
+
+2025-11-06 15:10:40 (34.8 MB/s) - ‘58728680-3cf7-11e9-94f6-5558e2e82ea9?sp=r’ saved [40699275/40699275]
+
